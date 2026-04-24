@@ -1,0 +1,60 @@
+# ─── Web framework ────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# ─── Base de datos ────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+pgvector==0.3.6
+
+# ─── Cola de tareas ───────────────────────────────────────
+celery==5.4.0
+redis==5.0.4
+flower==2.0.1
+
+# ─── LangChain / RAG ──────────────────────────────────────
+# IMPORTANTE: versiones verificadas como compatibles entre sí.
+# No actualizar versiones individuales sin actualizar todo el grupo.
+langchain==1.2.15
+langchain-core==1.3.0
+langchain-community==0.4.1
+langchain-google-genai==4.2.2
+langgraph==1.1.9
+
+# ─── Google AI ────────────────────────────────────────────
+google-generativeai==0.8.6
+
+# ─── Visión por computador ────────────────────────────────
+opencv-python-headless==4.9.0.80
+ultralytics==8.2.18
+torch==2.3.0
+torchvision==0.18.0
+efficientnet-pytorch==0.7.1
+Pillow==10.3.0
+
+# ─── OCR ──────────────────────────────────────────────────
+pytesseract==0.3.10
+pdf2image==1.17.0
+
+# ─── Generación de documentos ─────────────────────────────
+jinja2==3.1.4
+weasyprint==62.1
+reportlab==4.2.0
+
+# ─── Almacenamiento ───────────────────────────────────────
+boto3==1.34.120
+minio==7.2.7
+
+# ─── Telegram Bot ─────────────────────────────────────────
+python-telegram-bot==22.0
+
+# ─── Utilidades ───────────────────────────────────────────
+pydantic==2.11.10
+pydantic-settings==2.10.1
+python-dotenv==1.0.1
+httpx==0.28.1
+numpy==1.26.4
+pandas==2.2.2
