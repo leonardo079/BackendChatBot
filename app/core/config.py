@@ -26,12 +26,12 @@ class Settings(BaseSettings):
     GAN_ENDPOINT: str = "http://localhost:8001/reconstruct"
     GAN_MOCK_MODE: bool = True
 
-    # Storage
-    STORAGE_BACKEND: str = "minio"
-    MINIO_ENDPOINT: str = "http://localhost:9000"
-    MINIO_ACCESS_KEY: str = "minioadmin"
-    MINIO_SECRET_KEY: str = "minioadmin"
-    MINIO_BUCKET: str = "petroglyphs"
+    # Almacenamiento
+    STORAGE_BACKEND: str = "cloudinary"
+    CLOUDINARY_CLOUD_NAME: str = ""
+    CLOUDINARY_API_KEY: str = ""
+    CLOUDINARY_API_SECRET: str = ""
+    CLOUDINARY_URL: str = ""
 
     # Telegram
     TELEGRAM_BOT_TOKEN: str = ""
